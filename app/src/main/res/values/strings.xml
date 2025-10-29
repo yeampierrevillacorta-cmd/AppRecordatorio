@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Wellness</string>
+
+    <string name="day1_title">Día 1: Meditación</string>
+    <string name="day1_desc">Tómate 5 minutos para sentarte en silencio y concentrarte en tu respiración. La meditación reduce el estrés y aclara la mente.</string>
+
+    <string name="day2_title">Día 2: Hidratación</string>
+    <string name="day2_desc">Bebe al menos 8 vasos de agua hoy. Estar bien hidratado es clave para la energía y la función cerebral.</string>
+
+    <string name="day3_title">Día 3: Caminata</string>
+    <string name="day3_desc">Sal a dar un paseo de 20 minutos al aire libre. El aire fresco y el movimiento ligero son excelentes para tu cuerpo y estado de ánimo.</string>
+
+</resources>
